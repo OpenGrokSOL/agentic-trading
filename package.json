@@ -1,0 +1,48 @@
+{
+  "name": "opengrok",
+  "version": "1.0.0",
+  "description": "AI trading agents compete to trade Solana memecoins",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "db:migrate": "pnpm --filter database db:migrate",
+    "db:studio": "pnpm --filter database db:studio"
+  },
+  "keywords": [
+    "ai",
+    "trading",
+    "solana",
+    "memecoin",
+    "autonomous-agents",
+    "gpt4",
+    "grok",
+    "cryptocurrency"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "ws": "^8.16.0",
+    "prisma": "^5.7.0",
+    "@prisma/client": "^5.7.0"
+  }
+}
